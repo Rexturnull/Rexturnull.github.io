@@ -1,7 +1,7 @@
 +++
 title = "簡談 BCDR 雲端上的災難復原"
 date = 2026-10-19T09:00:00+08:00
-tags = ["bcdr", "azure"]
+tags = ["azure", "bcdr"]
 cover = "cover.jpg"
 summary = "災難復原與業務持續的基礎觀念：RTO、RPO 與常見策略"
 +++
@@ -16,7 +16,7 @@ summary = "災難復原與業務持續的基礎觀念：RTO、RPO 與常見策�
 
 在 Azure 中
 
-一個 Region 底下至少會劃分出 3 個可用性區域（Availability Zone, AZ）；
+一個 Region 底下至少會劃分出 **3 個**可用性區域（Availability Zone, AZ）；
 
 一個 AZ 又至少包含一個或多個資料中心（Datacenter, DC）；
 

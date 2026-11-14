@@ -1,0 +1,37 @@
+{{ $root := .root }}
+{{ $pages := .pages }}
+{{ $folders := .folders }}
+{{ $prefix := .prefix }}
+{{ $level := .level }}
+<ul class="topic-tree{{ if eq $level 0 }} topic-tree--root{{ end }}">
+  {{ range $folders }}
+    {{ if eq (path.Dir .) $prefix }}
+      {{ $id := . }}
+      {{ $title := path.Base $id }}
+      {{ with site.GetPage (path.Join $root.Path $id) }}{{ if .IsSection }}{{ $title = .Title }}{{ end }}{{ end }}
+      {{ $count := 0 }}
+      {{ range $pages }}
+        {{ $f := partial "page-folder.html" (dict "page" . "root" $root) }}
+        {{ if or (eq $f $id) (strings.HasPrefix $f (print $id "/")) }}{{ $count = add $count 1 }}{{ end }}
+      {{ end }}
+    <li class="topic-tree__item">
+      <div class="topic-tree__row" data-collapsed="true">
+        <button type="button" class="topic-tree__toggle">&#9656;</button>
+        <a class="topic-tree__link" href="#" data-topic-target="{{ $id }}">{{ $title }}</a>
+        <span class="topic-tree__count">({{ $count }})</span>
+      </div>
+      {{ partial "section-tree.html" (dict "root" $root "pages" $pages "folders" $folders "prefix" $id "level" (add $level 1)) }}
+    </li>
+    {{ end }}
+  {{ end }}
+  {{ range sort $pages "Title" }}
+    {{ if eq (partial "page-folder.html" (dict "page" . "root" $root)) $prefix }}
+    <li class="topic-tree__item topic-tree__item--leaf">
+      <div class="topic-tree__row">
+        <span class="topic-tree__toggle"></span>
+        <a class="topic-tree__link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </div>
+    </li>
+    {{ end }}
+  {{ end }}
+</ul>

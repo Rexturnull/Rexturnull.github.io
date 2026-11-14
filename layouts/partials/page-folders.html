@@ -1,0 +1,11 @@
+{{/* Folder chain of a page, e.g. ["azure", "azure/sub"]; empty at root level. */}}
+{{ $f := partial "page-folder.html" . }}
+{{ $ids := slice }}
+{{ if ne $f "." }}
+  {{ $acc := "" }}
+  {{ range split $f "/" }}
+    {{ $acc = path.Join $acc . }}
+    {{ $ids = $ids | append $acc }}
+  {{ end }}
+{{ end }}
+{{ return $ids }}

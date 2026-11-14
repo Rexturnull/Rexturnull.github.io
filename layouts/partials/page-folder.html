@@ -1,0 +1,3 @@
+{{/* Folder of a page relative to the section root: "." for root level, else "azure" or "azure/sub". */}}
+{{ $rel := strings.TrimPrefix .root.Path (path.Dir .page.Path) }}
+{{ return (cond (eq $rel "") "." (strings.TrimPrefix "/" $rel)) }}
