@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="473" height="440" viewBox="32 40 473 440" content="&lt;mxfile host=&quot;65bd71144e&quot;&gt;&lt;diagram name=&quot;Resource Allocation&quot; id=&quot;resource-allocation&quot;&gt;&lt;mxGraphModel dx=&quot;800&quot; dy=&quot;600&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;560&quot; pageHeight=&quot;520&quot; background=&quot;#ffffff&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;&lt;root&gt;
+&lt;mxCell id=&quot;0&quot;/&gt;
+&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;
+&lt;mxCell id=&quot;bracket&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;42&quot; y=&quot;88&quot; width=&quot;163&quot; height=&quot;344&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv1&quot; value=&quot;&quot; style=&quot;rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;80&quot; y=&quot;105&quot; width=&quot;87&quot; height=&quot;28&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv1-bar1&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;114&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv1-bar2&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;121&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv1-led&quot; value=&quot;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#222222;strokeWidth=2.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;144&quot; y=&quot;113&quot; width=&quot;12&quot; height=&quot;12&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv1-x1&quot; value=&quot;&quot; style=&quot;endArrow=none;html=1;strokeColor=#e74c3c;strokeWidth=5;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;110&quot; y=&quot;101&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;133&quot; y=&quot;137&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv1-x2&quot; value=&quot;&quot; style=&quot;endArrow=none;html=1;strokeColor=#e74c3c;strokeWidth=5;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;133&quot; y=&quot;101&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;110&quot; y=&quot;137&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;app1-a&quot; value=&quot;app1&quot; style=&quot;rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#2a7ab0;strokeColor=none;fontColor=#ffffff;fontSize=14;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;177&quot; y=&quot;106&quot; width=&quot;72&quot; height=&quot;26&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv2&quot; value=&quot;&quot; style=&quot;rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;80&quot; y=&quot;145&quot; width=&quot;87&quot; height=&quot;28&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv2-bar1&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;154&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv2-bar2&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;161&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv2-led&quot; value=&quot;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#222222;strokeWidth=2.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;144&quot; y=&quot;153&quot; width=&quot;12&quot; height=&quot;12&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;app1-b&quot; value=&quot;app1&quot; style=&quot;rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#2a7ab0;strokeColor=none;fontColor=#ffffff;fontSize=14;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;177&quot; y=&quot;146&quot; width=&quot;72&quot; height=&quot;26&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv3&quot; value=&quot;&quot; style=&quot;rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;80&quot; y=&quot;185&quot; width=&quot;87&quot; height=&quot;28&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv3-bar1&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;194&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv3-bar2&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;201&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv3-led&quot; value=&quot;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#222222;strokeWidth=2.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;144&quot; y=&quot;193&quot; width=&quot;12&quot; height=&quot;12&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;app2-a&quot; value=&quot;app2&quot; style=&quot;rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#1e9b4a;strokeColor=none;fontColor=#ffffff;fontSize=14;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;177&quot; y=&quot;186&quot; width=&quot;72&quot; height=&quot;26&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv4&quot; value=&quot;&quot; style=&quot;rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;80&quot; y=&quot;225&quot; width=&quot;87&quot; height=&quot;28&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv4-bar1&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;234&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv4-bar2&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;241&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv4-led&quot; value=&quot;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#222222;strokeWidth=2.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;144&quot; y=&quot;233&quot; width=&quot;12&quot; height=&quot;12&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv4-x1&quot; value=&quot;&quot; style=&quot;endArrow=none;html=1;strokeColor=#e74c3c;strokeWidth=5;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;110&quot; y=&quot;221&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;133&quot; y=&quot;257&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv4-x2&quot; value=&quot;&quot; style=&quot;endArrow=none;html=1;strokeColor=#e74c3c;strokeWidth=5;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;133&quot; y=&quot;221&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;110&quot; y=&quot;257&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;app2-b&quot; value=&quot;app2&quot; style=&quot;rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#1e9b4a;strokeColor=none;fontColor=#ffffff;fontSize=14;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;177&quot; y=&quot;226&quot; width=&quot;72&quot; height=&quot;26&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv5&quot; value=&quot;&quot; style=&quot;rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;80&quot; y=&quot;265&quot; width=&quot;87&quot; height=&quot;28&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv5-bar1&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;274&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv5-bar2&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;281&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv5-led&quot; value=&quot;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#222222;strokeWidth=2.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;144&quot; y=&quot;273&quot; width=&quot;12&quot; height=&quot;12&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv5-x1&quot; value=&quot;&quot; style=&quot;endArrow=none;html=1;strokeColor=#e74c3c;strokeWidth=5;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;110&quot; y=&quot;261&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;133&quot; y=&quot;297&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv5-x2&quot; value=&quot;&quot; style=&quot;endArrow=none;html=1;strokeColor=#e74c3c;strokeWidth=5;rounded=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;mxPoint x=&quot;133&quot; y=&quot;261&quot; as=&quot;sourcePoint&quot;/&gt;&lt;mxPoint x=&quot;110&quot; y=&quot;297&quot; as=&quot;targetPoint&quot;/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;app3-a&quot; value=&quot;app3&quot; style=&quot;rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#c9b660;strokeColor=none;fontColor=#ffffff;fontSize=14;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;177&quot; y=&quot;266&quot; width=&quot;72&quot; height=&quot;26&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv6&quot; value=&quot;&quot; style=&quot;rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;80&quot; y=&quot;305&quot; width=&quot;87&quot; height=&quot;28&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv6-bar1&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;314&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv6-bar2&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;321&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv6-led&quot; value=&quot;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#222222;strokeWidth=2.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;144&quot; y=&quot;313&quot; width=&quot;12&quot; height=&quot;12&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;app3-b&quot; value=&quot;app3&quot; style=&quot;rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#c9b660;strokeColor=none;fontColor=#ffffff;fontSize=14;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;177&quot; y=&quot;306&quot; width=&quot;72&quot; height=&quot;26&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv7&quot; value=&quot;&quot; style=&quot;rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#e8524a;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;80&quot; y=&quot;345&quot; width=&quot;87&quot; height=&quot;28&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv7-bar1&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;354&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv7-bar2&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;361&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv7-led&quot; value=&quot;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#222222;strokeWidth=2.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;144&quot; y=&quot;353&quot; width=&quot;12&quot; height=&quot;12&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;app4-a&quot; value=&quot;app4&quot; style=&quot;rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#c0702e;strokeColor=none;fontColor=#ffffff;fontSize=14;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;177&quot; y=&quot;346&quot; width=&quot;72&quot; height=&quot;26&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv8&quot; value=&quot;&quot; style=&quot;rounded=1;arcSize=22;whiteSpace=wrap;html=1;fillColor=#e8524a;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;80&quot; y=&quot;385&quot; width=&quot;87&quot; height=&quot;28&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv8-bar1&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;394&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv8-bar2&quot; value=&quot;&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#222222;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;90&quot; y=&quot;401&quot; width=&quot;26&quot; height=&quot;4&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;srv8-led&quot; value=&quot;&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#222222;strokeWidth=2.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;144&quot; y=&quot;393&quot; width=&quot;12&quot; height=&quot;12&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;app4-b&quot; value=&quot;app4&quot; style=&quot;rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#c0702e;strokeColor=none;fontColor=#ffffff;fontSize=14;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;177&quot; y=&quot;386&quot; width=&quot;72&quot; height=&quot;26&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;panel1&quot; value=&quot;&quot; style=&quot;shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;direction=south;size=23;base=16;position=0.76;position2=0.97;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;258&quot; y=&quot;50&quot; width=&quot;237&quot; height=&quot;92&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;panel2&quot; value=&quot;&quot; style=&quot;shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;direction=south;size=23;base=16;position=0.576;position2=0.663;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;258&quot; y=&quot;158&quot; width=&quot;237&quot; height=&quot;92&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;panel3&quot; value=&quot;&quot; style=&quot;shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;direction=south;size=23;base=16;position=0.256;position2=0.344;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;258&quot; y=&quot;268&quot; width=&quot;237&quot; height=&quot;90&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;panel4&quot; value=&quot;&quot; style=&quot;shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;direction=south;size=23;base=16;position=0.064;position2=0.032;rounded=1;arcSize=8;fillColor=#ffffff;strokeColor=#333333;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;258&quot; y=&quot;376&quot; width=&quot;237&quot; height=&quot;94&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p1-cpu-ring&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.donut;dx=8;whiteSpace=wrap;html=1;fillColor=#5cb85c;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;62&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p1-cpu-used&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.partConcEllipse;startAngle=0;endAngle=0.1;arcWidth=0.24;whiteSpace=wrap;html=1;fillColor=#1e8b3a;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;62&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p1-cpu-text&quot; value=&quot;CPU&amp;lt;br&amp;gt;10%&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;62&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p1-mem-ring&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.donut;dx=8;whiteSpace=wrap;html=1;fillColor=#c94a4a;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;62&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p1-mem-used&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.partConcEllipse;startAngle=0;endAngle=0.95;arcWidth=0.24;whiteSpace=wrap;html=1;fillColor=#9b1c1c;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;62&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p1-mem-text&quot; value=&quot;Memory&amp;lt;br&amp;gt;95%&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;62&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p2-cpu-ring&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.donut;dx=8;whiteSpace=wrap;html=1;fillColor=#5cb85c;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;170&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p2-cpu-used&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.partConcEllipse;startAngle=0;endAngle=0.1;arcWidth=0.24;whiteSpace=wrap;html=1;fillColor=#1e8b3a;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;170&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p2-cpu-text&quot; value=&quot;CPU&amp;lt;br&amp;gt;10%&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;170&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p2-mem-ring&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.donut;dx=8;whiteSpace=wrap;html=1;fillColor=#5cb85c;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;170&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p2-mem-used&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.partConcEllipse;startAngle=0;endAngle=0.05;arcWidth=0.24;whiteSpace=wrap;html=1;fillColor=#1e8b3a;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;170&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p2-mem-text&quot; value=&quot;Memory&amp;lt;br&amp;gt;5%&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;170&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p3-cpu-ring&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.donut;dx=8;whiteSpace=wrap;html=1;fillColor=#5cb85c;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;279&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p3-cpu-used&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.partConcEllipse;startAngle=0;endAngle=0.05;arcWidth=0.24;whiteSpace=wrap;html=1;fillColor=#1e8b3a;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;279&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p3-cpu-text&quot; value=&quot;CPU&amp;lt;br&amp;gt;5%&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;279&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p3-mem-ring&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.donut;dx=8;whiteSpace=wrap;html=1;fillColor=#5cb85c;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;279&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p3-mem-used&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.partConcEllipse;startAngle=0;endAngle=0.05;arcWidth=0.24;whiteSpace=wrap;html=1;fillColor=#1e8b3a;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;279&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p3-mem-text&quot; value=&quot;Memory&amp;lt;br&amp;gt;5%&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;279&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p4-cpu-ring&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.donut;dx=8;whiteSpace=wrap;html=1;fillColor=#c94a4a;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;389&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p4-cpu-used&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.partConcEllipse;startAngle=0;endAngle=0.9;arcWidth=0.24;whiteSpace=wrap;html=1;fillColor=#9b1c1c;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;389&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p4-cpu-text&quot; value=&quot;CPU&amp;lt;br&amp;gt;90%&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;308&quot; y=&quot;389&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p4-mem-ring&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.donut;dx=8;whiteSpace=wrap;html=1;fillColor=#c94a4a;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;389&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p4-mem-used&quot; value=&quot;&quot; style=&quot;shape=mxgraph.basic.partConcEllipse;startAngle=0;endAngle=0.75;arcWidth=0.24;whiteSpace=wrap;html=1;fillColor=#9b1c1c;strokeColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;389&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;mxCell id=&quot;p4-mem-text&quot; value=&quot;Memory&amp;lt;br&amp;gt;75%&quot; style=&quot;text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#222222;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;398&quot; y=&quot;389&quot; width=&quot;68&quot; height=&quot;68&quot; as=&quot;geometry&quot;/&gt;&lt;/mxCell&gt;
+&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;">
+  <rect x="32" y="40" width="473" height="440" fill="#ffffff"/>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="42" y="88" width="163" height="344" fill="none" stroke="#333333" stroke-width="2"/>
+
+    <rect x="80" y="105" width="87" height="28" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+    <rect x="90" y="114" width="26" height="4" fill="#222222"/>
+    <rect x="90" y="121" width="26" height="4" fill="#222222"/>
+    <circle cx="150" cy="119" r="6" fill="none" stroke="#222222" stroke-width="2.5"/>
+    <path d="M110 101 L133 137 M133 101 L110 137" stroke="#e74c3c" stroke-width="5"/>
+    <rect x="177" y="106" width="72" height="26" rx="7.8" fill="#2a7ab0"/>
+    <text x="213" y="124" font-size="14" fill="#ffffff">app1</text>
+
+    <rect x="80" y="145" width="87" height="28" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+    <rect x="90" y="154" width="26" height="4" fill="#222222"/>
+    <rect x="90" y="161" width="26" height="4" fill="#222222"/>
+    <circle cx="150" cy="159" r="6" fill="none" stroke="#222222" stroke-width="2.5"/>
+    <rect x="177" y="146" width="72" height="26" rx="7.8" fill="#2a7ab0"/>
+    <text x="213" y="164" font-size="14" fill="#ffffff">app1</text>
+
+    <rect x="80" y="185" width="87" height="28" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+    <rect x="90" y="194" width="26" height="4" fill="#222222"/>
+    <rect x="90" y="201" width="26" height="4" fill="#222222"/>
+    <circle cx="150" cy="199" r="6" fill="none" stroke="#222222" stroke-width="2.5"/>
+    <rect x="177" y="186" width="72" height="26" rx="7.8" fill="#1e9b4a"/>
+    <text x="213" y="204" font-size="14" fill="#ffffff">app2</text>
+
+    <rect x="80" y="225" width="87" height="28" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+    <rect x="90" y="234" width="26" height="4" fill="#222222"/>
+    <rect x="90" y="241" width="26" height="4" fill="#222222"/>
+    <circle cx="150" cy="239" r="6" fill="none" stroke="#222222" stroke-width="2.5"/>
+    <path d="M110 221 L133 257 M133 221 L110 257" stroke="#e74c3c" stroke-width="5"/>
+    <rect x="177" y="226" width="72" height="26" rx="7.8" fill="#1e9b4a"/>
+    <text x="213" y="244" font-size="14" fill="#ffffff">app2</text>
+
+    <rect x="80" y="265" width="87" height="28" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+    <rect x="90" y="274" width="26" height="4" fill="#222222"/>
+    <rect x="90" y="281" width="26" height="4" fill="#222222"/>
+    <circle cx="150" cy="279" r="6" fill="none" stroke="#222222" stroke-width="2.5"/>
+    <path d="M110 261 L133 297 M133 261 L110 297" stroke="#e74c3c" stroke-width="5"/>
+    <rect x="177" y="266" width="72" height="26" rx="7.8" fill="#c9b660"/>
+    <text x="213" y="284" font-size="14" fill="#ffffff">app3</text>
+
+    <rect x="80" y="305" width="87" height="28" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+    <rect x="90" y="314" width="26" height="4" fill="#222222"/>
+    <rect x="90" y="321" width="26" height="4" fill="#222222"/>
+    <circle cx="150" cy="319" r="6" fill="none" stroke="#222222" stroke-width="2.5"/>
+    <rect x="177" y="306" width="72" height="26" rx="7.8" fill="#c9b660"/>
+    <text x="213" y="324" font-size="14" fill="#ffffff">app3</text>
+
+    <rect x="80" y="345" width="87" height="28" rx="6" fill="#e8524a" stroke="#333333" stroke-width="1.5"/>
+    <rect x="90" y="354" width="26" height="4" fill="#222222"/>
+    <rect x="90" y="361" width="26" height="4" fill="#222222"/>
+    <circle cx="150" cy="359" r="6" fill="none" stroke="#222222" stroke-width="2.5"/>
+    <rect x="177" y="346" width="72" height="26" rx="7.8" fill="#c0702e"/>
+    <text x="213" y="364" font-size="14" fill="#ffffff">app4</text>
+
+    <rect x="80" y="385" width="87" height="28" rx="6" fill="#e8524a" stroke="#333333" stroke-width="1.5"/>
+    <rect x="90" y="394" width="26" height="4" fill="#222222"/>
+    <rect x="90" y="401" width="26" height="4" fill="#222222"/>
+    <circle cx="150" cy="399" r="6" fill="none" stroke="#222222" stroke-width="2.5"/>
+    <rect x="177" y="386" width="72" height="26" rx="7.8" fill="#c0702e"/>
+    <text x="213" y="404" font-size="14" fill="#ffffff">app4</text>
+
+    <path d="M281 50 L495 50 L495 142 L281 142 L281 136 L258 139 L281 120 Z" fill="#ffffff" stroke="#333333" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M281 158 L495 158 L495 250 L281 250 L281 227 L258 219 L281 211 Z" fill="#ffffff" stroke="#333333" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M281 268 L495 268 L495 358 L281 358 L281 307 L258 299 L281 291 Z" fill="#ffffff" stroke="#333333" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M281 376 L495 376 L495 470 L281 470 L281 398 L258 379 L281 382 Z" fill="#ffffff" stroke="#333333" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <g fill="none" stroke-width="8">
+      <circle cx="342" cy="96" r="30" stroke="#5cb85c"/>
+      <path d="M342 66 A30 30 0 0 1 359.63 71.73" stroke="#1e8b3a"/>
+      <circle cx="432" cy="96" r="30" stroke="#c94a4a"/>
+      <path d="M432 66 A30 30 0 1 1 422.73 67.47" stroke="#9b1c1c"/>
+
+      <circle cx="342" cy="204" r="30" stroke="#5cb85c"/>
+      <path d="M342 174 A30 30 0 0 1 359.63 179.73" stroke="#1e8b3a"/>
+      <circle cx="432" cy="204" r="30" stroke="#5cb85c"/>
+      <path d="M432 174 A30 30 0 0 1 441.27 175.47" stroke="#1e8b3a"/>
+
+      <circle cx="342" cy="313" r="30" stroke="#5cb85c"/>
+      <path d="M342 283 A30 30 0 0 1 351.27 284.47" stroke="#1e8b3a"/>
+      <circle cx="432" cy="313" r="30" stroke="#5cb85c"/>
+      <path d="M432 283 A30 30 0 0 1 441.27 284.47" stroke="#1e8b3a"/>
+
+      <circle cx="342" cy="423" r="30" stroke="#c94a4a"/>
+      <path d="M342 393 A30 30 0 1 1 324.37 398.73" stroke="#9b1c1c"/>
+      <circle cx="432" cy="423" r="30" stroke="#c94a4a"/>
+      <path d="M432 393 A30 30 0 1 1 402 423" stroke="#9b1c1c"/>
+    </g>
+
+    <g font-size="12" fill="#222222">
+      <text x="342" y="94">CPU</text><text x="342" y="108">10%</text>
+      <text x="432" y="94">Memory</text><text x="432" y="108">95%</text>
+      <text x="342" y="202">CPU</text><text x="342" y="216">10%</text>
+      <text x="432" y="202">Memory</text><text x="432" y="216">5%</text>
+      <text x="342" y="311">CPU</text><text x="342" y="325">5%</text>
+      <text x="432" y="311">Memory</text><text x="432" y="325">5%</text>
+      <text x="342" y="421">CPU</text><text x="342" y="435">90%</text>
+      <text x="432" y="421">Memory</text><text x="432" y="435">75%</text>
+    </g>
+  </g>
+</svg>

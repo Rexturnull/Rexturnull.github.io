@@ -24,7 +24,7 @@
     </li>
     {{ end }}
   {{ end }}
-  {{ range sort $pages "Title" }}
+  {{ range $pages.ByDate }}
     {{ if eq (partial "page-folder.html" (dict "page" . "root" $root)) $prefix }}
     <li class="topic-tree__item topic-tree__item--leaf">
       <div class="topic-tree__row">
