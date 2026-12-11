@@ -3,7 +3,7 @@ title = "Kubernetes 架構介紹與部署實作"
 date = 2026-12-11T09:00:00+08:00
 tags = ["kubernetes"]
 cover = "cover.jpg"
-summary = "從 Control Plane 到 Worker Node 認識 Kubernetes 架構，並實際建置一座叢集"
+summary = "認識 Kubernetes 的 Pod、Service、Ingress 等核心元件，並用 Minikube 在本機部署一個跨 Namespace 的簡單網站，並進行連線測試"
 +++
 
 # Introduction
