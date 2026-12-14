@@ -262,6 +262,36 @@ curl "http://localhost/po2/?url=http://deploy1-svc.ns1"
 
 > Namespace 只做名稱上的區隔，預設情況下不同 Namespace 的 Pod 網路是互通的，透過 K8s 的 DNS 規則就能找到彼此的 Service。
 
+# Headlamp
+
+> Headlamp is an easy-to-use and extensible Kubernetes web UI.
+>
+> <cite>— [Headlamp Documentation](https://headlamp.dev/docs/latest/)</cite>
+
+前面都是透過 kubectl 指令查看資源，但元件一多，就很難一眼看出彼此之間的關係，這時可以借助圖形化工具來輔助。
+
+Headlamp 是 CNCF 的 K8s 圖形化管理工具，會直接讀取 `~/.kube/config` 連線到 Cluster，不需要額外在 Cluster 裡安裝任何元件
+
+**CNCF**：
+Cloud Native Computing Foundation，隸屬於非營利組織 Linux Foundation，負責託管 Kubernetes、Prometheus、Envoy 等雲原生開源專案，K8s 生態系中常見的工具多半都出自 CNCF
+
+```bash
+# Install
+brew install --cask headlamp
+
+# Make sure the cluster is running and the context is minikube
+minikube status
+kubectl config current-context
+
+open -a Headlamp
+```
+
+開啟後選擇 `minikube`，左側點選 **Map**，上方 Namespace 篩選 `ns1`、`ns2`，就能看到各元件之間的拓撲圖
+
+<img src="./_src/Headlamp-Map.png" width="800" alt="Headlamp Map view of ns1 and ns2 components" />
+
+> 圖中可以看到 Ingress → Service → Pod 的流量路徑；而 Deployment 其實是透過 **ReplicaSet** 來維持 Pod 的數量，再由 ReplicaSet 管理底下的多個 Pod。
+
 # Summary
 本篇從架構開始認識 K8s 的元件，再透過 Minikube 在本機實際建置一座 Cluster：
 - **Pod** 是最小執行單位，**Deployment** 則負責批量部署與自我修復
