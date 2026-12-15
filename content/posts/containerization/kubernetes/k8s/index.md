@@ -141,7 +141,7 @@ kubectl get services -A
 # K8s Practice
 
 ## Architecture
-我們架設一個簡單的 .NET 網站，相關的 Demo 檔案放在 [GitHub](https://github.com/Rexturnull/DevOps/tree/master/Containerization/Kubernetes/k8s-practice)。
+我們架設一個簡單的 .NET 網站，相關的 Demo 檔案放在 [k8s-playground](https://github.com/Rexturnull/k8s-playground)。
 
 `app/` 是 .NET 網站，`k8s/` 是對應的 K8s 元件 YAML 檔案。我們建立兩個 Namespace，裡面的資源完全相同，包含 Pod 與 Deployment，結構如下：
 
@@ -261,6 +261,47 @@ curl "http://localhost/po2/?url=http://deploy1-svc.ns1"
 <img src="./_src/Pod-Connection-Reverse.png" width="720" alt="po2 connects back to deploy1-svc in ns1" />
 
 > Namespace 只做名稱上的區隔，預設情況下不同 Namespace 的 Pod 網路是互通的，透過 K8s 的 DNS 規則就能找到彼此的 Service。
+
+
+## Redeploy
+修改 `app/` 的程式碼後，需要重新 build image，並讓 Pod 換上新版本：
+
+- `podman build` 的 image 只存在本機 Podman，minikube 看不到，要用 `minikube image build` 建在 Cluster 裡
+- Pod 使用 `imagePullPolicy: Never` 搭配 `latest` tag，K8s 無從得知 image 已更新，必須手動重建 Pod
+
+```bash
+# APP_VERSION is shown on the page as Image Version
+# minikube uses containerd (buildctl): pass build args via --build-opt=opt=build-arg:KEY=VALUE
+minikube image build -t k8s-demo-app:latest \
+  --build-opt=opt=build-arg:APP_VERSION=$(git rev-parse --short HEAD) \
+  ./k8s-practice/app
+```
+```bash
+# Deployment: rolling restart replaces Pods one by one without downtime
+kubectl rollout restart deploy/deploy1 -n ns1
+kubectl rollout restart deploy/deploy2 -n ns2
+kubectl rollout status deploy/deploy1 -n ns1
+
+# Standalone Pod has no controller: delete and re-apply
+kubectl delete pod po1 -n ns1
+kubectl delete pod po2 -n ns2
+kubectl apply -f k8s-practice/k8s/po1.yaml -f k8s-practice/k8s/po2.yaml
+```
+```bash
+kubectl exec -n ns1 deploy/deploy1 -- printenv APP_VERSION
+curl http://localhost/deploy1
+```
+
+> 這裡也能看出 Deployment 與單獨 Pod 的差異：Deployment 能滾動更新、服務不中斷；單獨的 Pod 只能刪掉重建。
+
+也可以用瀏覽器開啟 `http://localhost/po1`，頁面下方的 **Connection Test** 依照上面的寫法分組，直接點選就能測試連線：
+- **Same Namespace**：`<service>`
+- **Cross Namespace**：`<service>.<namespace>`
+- **Full DNS Name**：`<service>.<namespace>.svc.cluster.local`
+- **Load Balancing**：Cluster 內部經過 Service 的流量分配，連續發送 6 次請求並只列出每次的 `Server`；上面的 `for` 迴圈則是從外部經過 Ingress 的流量分配
+
+<img src="./_src/Pod-Connection-Web.png" width="720" alt="Demo page with Ingress links and Connection Test" />
+
 
 # Headlamp
 
